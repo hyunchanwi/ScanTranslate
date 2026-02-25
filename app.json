@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "translate",
+    "slug": "translate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ],
+      "package": "com.anonymous.translate"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "실시간 자막 번역을 위해 카메라 접근 권한이 필요합니다."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "실시간 오디오 번역을 위해 마이크 접근 권한이 필요합니다."
+        }
+      ],
+      "react-native-frame-capture",
+      "rn-mlkit-ocr"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "876b1c1b-4d73-468b-a7a7-dfb1bfee6565"
+      }
+    }
+  }
+}

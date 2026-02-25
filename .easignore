@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+android/
+ios/
+.DS_Store
+eas.json
+tmp/
+.Trash/
+
+**/.npm
+Library/
