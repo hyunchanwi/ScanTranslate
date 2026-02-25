@@ -6,7 +6,11 @@ import {
     ScrollView,
     TouchableOpacity,
     Switch,
+    Alert,
+    Platform,
 } from 'react-native';
+import * as FileSystem from 'expo-file-system';
+import * as IntentLauncher from 'expo-intent-launcher';
 import { Colors, Spacing, FontSize, BorderRadius } from '../styles/theme';
 
 export default function SettingsScreen() {
@@ -14,6 +18,59 @@ export default function SettingsScreen() {
     const [darkMode, setDarkMode] = useState(true);
     const [haptics, setHaptics] = useState(true);
     const [showOriginal, setShowOriginal] = useState(true);
+    const [isDownloading, setIsDownloading] = useState(false);
+    const [downloadProgress, setDownloadProgress] = useState(0);
+
+    const handleDownloadApk = async () => {
+        // 사용자 깃허브 레포지토리의 최신 릴리즈 APK 경로
+        const APK_URL = 'https://github.com/hyunchanwi/ScanTranslate/releases/latest/download/translate.apk';
+        const fileUri = `${FileSystem.documentDirectory}update.apk`;
+
+        try {
+            Alert.alert(
+                '업데이트 다운로드',
+                '최신 버전의 APK 파일을 다운로드하시겠습니까?\n(깃허브 업로드 전이라면 다운로드가 실패할 수 있습니다.)',
+                [
+                    { text: '취소', style: 'cancel' },
+                    {
+                        text: '다운로드',
+                        onPress: async () => {
+                            setIsDownloading(true);
+                            setDownloadProgress(0);
+
+                            const downloadResumable = FileSystem.createDownloadResumable(
+                                APK_URL,
+                                fileUri,
+                                {},
+                                (progressInfo) => {
+                                    const progress = progressInfo.totalBytesWritten / progressInfo.totalBytesExpectedToWrite;
+                                    setDownloadProgress(progress);
+                                }
+                            );
+
+                            const result = await downloadResumable.downloadAsync();
+                            if (result?.uri && Platform.OS === 'android') {
+                                // 다운로드 완료, 안드로이드 패키지 인스톨러 실행
+                                // Android N 이상 대응: FileSystem 모듈이 제공하는 content:// URI 사용
+                                const contentUri = await FileSystem.getContentUriAsync(result.uri);
+
+                                await IntentLauncher.startActivityAsync('android.intent.action.VIEW', {
+                                    data: contentUri,
+                                    flags: 1, // Intent.FLAG_GRANT_READ_URI_PERMISSION
+                                    type: 'application/vnd.android.package-archive',
+                                });
+                            }
+                            setIsDownloading(false);
+                        }
+                    }
+                ]
+            );
+        } catch (error) {
+            console.error(error);
+            setIsDownloading(false);
+            Alert.alert('오류', '업데이트 파일을 다운로드하거나 실행하는 중 문제가 발생했습니다.');
+        }
+    };
 
     return (
         <ScrollView style={styles.container} contentContainerStyle={styles.content}>
@@ -137,6 +194,27 @@ export default function SettingsScreen() {
                         <Text style={styles.settingDesc}>1.0.0 (Beta)</Text>
                     </View>
                 </View>
+
+                <TouchableOpacity
+                    style={styles.settingItem}
+                    onPress={handleDownloadApk}
+                    disabled={isDownloading}
+                >
+                    <View style={styles.settingInfo}>
+                        <Text style={styles.settingLabel}>
+                            새 업데이트 다운로드
+                            {isDownloading && ` (${Math.round(downloadProgress * 100)}%)`}
+                        </Text>
+                        <Text style={styles.settingDesc}>
+                            {isDownloading
+                                ? '최신 APK 버전을 다운로드하고 있습니다...'
+                                : '깃허브에서 최신 앱을 직접 덮어씌웁니다'}
+                        </Text>
+                    </View>
+                    <Text style={styles.chevron}>
+                        {isDownloading ? '⏳' : '📥'}
+                    </Text>
+                </TouchableOpacity>
 
                 <TouchableOpacity style={styles.settingItem}>
                     <View style={styles.settingInfo}>

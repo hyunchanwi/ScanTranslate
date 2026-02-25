@@ -10,6 +10,7 @@ import {
     Platform,
 } from 'react-native';
 import { CameraView, useCameraPermissions } from 'expo-camera';
+import { Audio } from 'expo-av';
 import * as ImagePicker from 'expo-image-picker';
 import { Colors, Spacing, FontSize, BorderRadius } from '../styles/theme';
 import TranslationResultView from '../components/TranslationResult';
@@ -23,6 +24,7 @@ import {
     isCaptureActive,
     isScreenCaptureSupported,
 } from '../services/screenCaptureService';
+import * as FloatingOverlay from '../../modules/floating-overlay';
 
 type CaptureMode = 'idle' | 'realtime' | 'camera' | 'screenshot';
 
@@ -40,6 +42,7 @@ export default function SubtitleScreen() {
 
     const pulseAnim = useRef(new Animated.Value(1)).current;
     const processingRef = useRef(false);
+    const silentAudioRef = useRef<Audio.Sound | null>(null);
 
     // 펄스 애니메이션 (실시간 모드 활성 중)
     useEffect(() => {
@@ -69,6 +72,13 @@ export default function SubtitleScreen() {
             if (isCaptureActive()) {
                 stopScreenCapture();
             }
+            if (Platform.OS === 'android') {
+                FloatingOverlay.hideOverlay();
+            }
+            if (silentAudioRef.current) {
+                silentAudioRef.current.unloadAsync();
+                silentAudioRef.current = null;
+            }
         };
     }, []);
 
@@ -84,17 +94,34 @@ export default function SubtitleScreen() {
             setIsProcessing(true);
 
             try {
+                if (Platform.OS === 'android') {
+                    FloatingOverlay.updateText(`[디버그] 화면 캡처됨 📸\n분석 준비 중...`);
+                }
+
                 // 1. OCR: 이미지 → 텍스트
                 const ocrResult = await recognizeText(imageUri);
 
                 if (!ocrResult.text || ocrResult.text.trim().length < 2) {
-                    // 텍스트 없으면 스킵
+                    if (Platform.OS === 'android') {
+                        FloatingOverlay.updateText(`[디버그] 글자를 찾지 못했습니다.\n(인식 결과 없음 혹은 너무 짧음)`);
+                    }
                     return;
+                }
+
+                if (Platform.OS === 'android') {
+                    FloatingOverlay.updateText(`[디버그] 텍스트 인식됨:\n"${ocrResult.text.substring(0, 15)}..."`);
                 }
 
                 // 2. 중복 체크 (같은 자막 반복 번역 방지)
                 if (isDuplicateText(ocrResult.text)) {
+                    if (Platform.OS === 'android') {
+                        FloatingOverlay.updateText(`[디버그] 동일 내용 스킵:\n"${ocrResult.text.substring(0, 15)}..."`);
+                    }
                     return;
+                }
+
+                if (Platform.OS === 'android') {
+                    FloatingOverlay.updateText(`[디버그] 온라인 번역 요청 중... 🌐`);
                 }
 
                 // 3. 번역
@@ -104,8 +131,16 @@ export default function SubtitleScreen() {
                 setCurrentResult(result);
                 setHistory((prev) => [result, ...prev].slice(0, 50)); // 최대 50개
                 setFrameCount((prev) => prev + 1);
+
+                // 플로팅 오버레이창(Android)에도 최종 번역 텍스트 업데이트
+                if (Platform.OS === 'android') {
+                    FloatingOverlay.updateText(result.translatedText);
+                }
             } catch (error) {
                 console.error('[SubtitleScreen] Frame processing error:', error);
+                if (Platform.OS === 'android') {
+                    FloatingOverlay.updateText(`[디버그 오류] 파이프라인 에러:\n${String(error).substring(0, 30)}`);
+                }
             } finally {
                 processingRef.current = false;
                 setIsProcessing(false);
@@ -121,7 +156,29 @@ export default function SubtitleScreen() {
         if (captureMode === 'realtime') {
             // 중지
             await stopScreenCapture();
+            if (Platform.OS === 'android') {
+                FloatingOverlay.hideOverlay();
+            }
+            if (silentAudioRef.current) {
+                await silentAudioRef.current.stopAsync();
+                await silentAudioRef.current.unloadAsync();
+                silentAudioRef.current = null;
+            }
+
             setCaptureMode('idle');
+            return;
+        }
+
+        // 시작 전 안드로이드 권한 확인
+        if (Platform.OS === 'android' && !FloatingOverlay.checkPermission()) {
+            Alert.alert(
+                '권한 필요',
+                '자막을 웹 브라우저나 동영상 플레이어 등 다른 앱 화면 위에 띄우기 위해 "다른 앱 위에 표시" 권한이 필요합니다.',
+                [
+                    { text: '취소', style: 'cancel' },
+                    { text: '권한 설정하기', onPress: () => FloatingOverlay.requestPermission() }
+                ]
+            );
             return;
         }
 
@@ -129,6 +186,28 @@ export default function SubtitleScreen() {
         setCaptureMode('realtime');
         clearTextHistory();
         setFrameCount(0);
+
+        if (Platform.OS === 'android') {
+            FloatingOverlay.showOverlay();
+            FloatingOverlay.updateText('번역 대기 중...');
+
+            // 백그라운드에서 JS 스레드가 멈추지 않도록 무음 오디오 재생
+            try {
+                await Audio.setAudioModeAsync({
+                    staysActiveInBackground: true,
+                    shouldDuckAndroid: false,
+                    playThroughEarpieceAndroid: false,
+                });
+                const silentBase64 = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQQAAAAAAwADAAAA';
+                const { sound } = await Audio.Sound.createAsync(
+                    { uri: silentBase64 },
+                    { shouldPlay: true, isLooping: true }
+                );
+                silentAudioRef.current = sound;
+            } catch (e) {
+                console.log('[Background Audio] Init error', e);
+            }
+        }
 
         const started = await startScreenCapture(
             (frame) => {

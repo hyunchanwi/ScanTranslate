@@ -115,13 +115,14 @@ export default function HomeScreen({ onNavigate }: HomeScreenProps) {
                         activeOpacity={0.85}
                     >
                         <View style={[styles.cardGlow, { backgroundColor: Colors.accent }]} />
-                        <Text style={styles.cardIcon}>🎤</Text>
-                        <Text style={styles.cardTitle}>오디오 모드</Text>
+                        <Text style={styles.cardIcon}>🎧</Text>
+                        <Text style={styles.cardTitle}>오디오 모드 (준비 중)</Text>
                         <Text style={styles.cardDesc}>
-                            마이크로 소리를 듣고{'\n'}실시간 음성 인식 & 번역합니다
+                            스마트폰 내부 영상 소리를 번역합니다.{'\n'}
+                            (오디오 캡처 플러그인 개발 후 지원)
                         </Text>
                         <View style={styles.cardArrow}>
-                            <Text style={styles.cardArrowText}>시작 →</Text>
+                            <Text style={styles.cardArrowText}>안내 보기 →</Text>
                         </View>
                     </TouchableOpacity>
                 </View>

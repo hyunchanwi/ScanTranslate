@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import {
-  SafeAreaView,
   StyleSheet,
   StatusBar,
   TouchableOpacity,
   View,
   Text,
 } from 'react-native';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import HomeScreen from './src/screens/HomeScreen';
 import SubtitleScreen from './src/screens/SubtitleScreen';
 import AudioScreen from './src/screens/AudioScreen';
@@ -34,59 +34,61 @@ export default function App() {
   };
 
   return (
-    <SafeAreaView style={styles.container}>
-      <StatusBar barStyle="light-content" backgroundColor={Colors.bgDark} />
+    <SafeAreaProvider>
+      <SafeAreaView style={styles.container} edges={['top', 'bottom']}>
+        <StatusBar barStyle="light-content" backgroundColor={Colors.bgDark} />
 
-      {/* Screen Content */}
-      <View style={styles.content}>
-        {renderScreen()}
-      </View>
-
-      {/* Bottom Navigation (shown when not on home) */}
-      {currentScreen !== 'home' && (
-        <View style={styles.bottomNav}>
-          <TouchableOpacity
-            style={styles.navItem}
-            onPress={() => setCurrentScreen('home')}
-          >
-            <Text style={styles.navIcon}>🏠</Text>
-            <Text style={styles.navLabel}>
-              홈
-            </Text>
-          </TouchableOpacity>
-
-          <TouchableOpacity
-            style={[styles.navItem, currentScreen === 'subtitle' && styles.navItemActive]}
-            onPress={() => setCurrentScreen('subtitle')}
-          >
-            <Text style={styles.navIcon}>📸</Text>
-            <Text style={[styles.navLabel, currentScreen === 'subtitle' && styles.navLabelActive]}>
-              자막
-            </Text>
-          </TouchableOpacity>
-
-          <TouchableOpacity
-            style={[styles.navItem, currentScreen === 'audio' && styles.navItemActive]}
-            onPress={() => setCurrentScreen('audio')}
-          >
-            <Text style={styles.navIcon}>🎤</Text>
-            <Text style={[styles.navLabel, currentScreen === 'audio' && styles.navLabelActive]}>
-              오디오
-            </Text>
-          </TouchableOpacity>
-
-          <TouchableOpacity
-            style={[styles.navItem, currentScreen === 'settings' && styles.navItemActive]}
-            onPress={() => setCurrentScreen('settings')}
-          >
-            <Text style={styles.navIcon}>⚙️</Text>
-            <Text style={[styles.navLabel, currentScreen === 'settings' && styles.navLabelActive]}>
-              설정
-            </Text>
-          </TouchableOpacity>
+        {/* Screen Content */}
+        <View style={styles.content}>
+          {renderScreen()}
         </View>
-      )}
-    </SafeAreaView>
+
+        {/* Bottom Navigation (shown when not on home) */}
+        {currentScreen !== 'home' && (
+          <View style={styles.bottomNav}>
+            <TouchableOpacity
+              style={styles.navItem}
+              onPress={() => setCurrentScreen('home')}
+            >
+              <Text style={styles.navIcon}>🏠</Text>
+              <Text style={styles.navLabel}>
+                홈
+              </Text>
+            </TouchableOpacity>
+
+            <TouchableOpacity
+              style={[styles.navItem, currentScreen === 'subtitle' && styles.navItemActive]}
+              onPress={() => setCurrentScreen('subtitle')}
+            >
+              <Text style={styles.navIcon}>📸</Text>
+              <Text style={[styles.navLabel, currentScreen === 'subtitle' && styles.navLabelActive]}>
+                자막
+              </Text>
+            </TouchableOpacity>
+
+            <TouchableOpacity
+              style={[styles.navItem, currentScreen === 'audio' && styles.navItemActive]}
+              onPress={() => setCurrentScreen('audio')}
+            >
+              <Text style={styles.navIcon}>🎤</Text>
+              <Text style={[styles.navLabel, currentScreen === 'audio' && styles.navLabelActive]}>
+                오디오
+              </Text>
+            </TouchableOpacity>
+
+            <TouchableOpacity
+              style={[styles.navItem, currentScreen === 'settings' && styles.navItemActive]}
+              onPress={() => setCurrentScreen('settings')}
+            >
+              <Text style={styles.navIcon}>⚙️</Text>
+              <Text style={[styles.navLabel, currentScreen === 'settings' && styles.navLabelActive]}>
+                설정
+              </Text>
+            </TouchableOpacity>
+          </View>
+        )}
+      </SafeAreaView>
+    </SafeAreaProvider>
   );
 }
 

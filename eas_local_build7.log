@@ -1,0 +1,851 @@
+Using EAS CLI without version control system is not recommended, use this mode only if you know what you are doing.
+Resolved "preview" environment for the build. Learn more: https://docs.expo.dev/eas/environment-variables/#setting-the-environment-for-your-builds
+No environment variables with visibility "Plain text" and "Sensitive" found for the "preview" environment on EAS.
+
+✔ Using remote Android credentials (Expo server)
+✔ Using Keystore from configuration: Build Credentials qpM_EmlHtV (default)
+⠋ Computing project fingerprint⠙ Computing project fingerprint⠹ Computing project fingerprint⠸ Computing project fingerprint⠼ Computing project fingerprint⠴ Computing project fingerprint⠦ Computing project fingerprint⠧ Computing project fingerprint⠇ Computing project fingerprint⠏ Computing project fingerprint⠋ Computing project fingerprint✔ Computed project fingerprint
+ANDROID_NDK_HOME environment variable was not specified, continuing build without NDK
+[SETUP_WORKINGDIR] Preparing workingdir /var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa
+[START_BUILD] Starting build
+  "job": {
+    "type": "managed",
+    "platform": "android",
+    "projectRootDirectory": ".",
+    "projectArchive": {
+      "type": "PATH",
+      "path": "/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-cli-nodejs/728f0e06-a8a3-4a59-a079-5804e53b10f4.tar.gz"
+    },
+    "builderEnvironment": {
+      "env": {}
+    },
+    "cache": {
+      "disabled": false,
+      "paths": [],
+      "clear": false
+    },
+    "updates": {},
+    "buildType": "apk",
+    "username": "hyunchan09",
+    "version": {
+      "versionCode": "1"
+    },
+    "experimental": {},
+    "mode": "build",
+    "triggeredBy": "EAS_CLI",
+    "appId": "876b1c1b-4d73-468b-a7a7-dfb1bfee6565",
+    "initiatingUserId": "d2128b7c-e584-4e86-935c-0a0a92901993"
+  }
+Local build, skipping project archive refresh
+[READ_EAS_JSON] Failed to read eas.json.
+Error: eas.json does not exist in /var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build.
+    at readEasJsonContents (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/utils/project.js:55:15)
+    at /Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/common/setup.js:61:71
+    at BuildContext.runBuildPhase (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/context.js:123:34)
+    at setupAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/common/setup.js:59:15)
+    at async buildAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/android.js:41:5)
+    at async runBuilderWithHooksAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/common.js:12:13)
+    at async Object.androidBuilder (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/android.js:28:16)
+    at async buildAndroidAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/eas-cli-local-build-plugin/dist/android.js:43:12)
+    at async buildAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/eas-cli-local-build-plugin/dist/build.js:54:29)
+    at async main (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/eas-cli-local-build-plugin/dist/main.js:16:9)
+[READ_PACKAGE_JSON] Using package.json:
+[READ_PACKAGE_JSON] {
+  "name": "translate",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~6.1.2",
+    "@expo/vector-icons": "^15.1.1",
+    "@react-navigation/bottom-tabs": "^7.14.0",
+    "@react-navigation/native": "^7.1.28",
+    "expo": "~54.0.33",
+    "expo-av": "^16.0.8",
+    "expo-camera": "^17.0.10",
+    "expo-haptics": "^15.0.8",
+    "expo-image-picker": "^17.0.10",
+    "expo-speech": "~14.0.8",
+    "expo-status-bar": "~3.0.9",
+    "expo-updates": "~29.0.16",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-frame-capture": "^1.1.3",
+    "react-native-reanimated": "^4.2.2",
+    "react-native-safe-area-context": "^5.7.0",
+    "react-native-screens": "^4.24.0",
+    "react-native-web": "^0.21.0",
+    "rn-mlkit-ocr": "^0.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
+[INSTALL_DEPENDENCIES] Running "npm ci --include=dev" in /var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build directory
+[INSTALL_DEPENDENCIES] npm warn deprecated inflight@1.0.6: This module is not supported, and leaks memory. Do not use it. Check out lru-cache if you want a good and tested way to coalesce async requests by a key value, which is much more comprehensive and powerful.
+[INSTALL_DEPENDENCIES] npm warn deprecated rimraf@3.0.2: Rimraf versions prior to v4 are no longer supported
+[INSTALL_DEPENDENCIES] npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+[INSTALL_DEPENDENCIES] npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+[INSTALL_DEPENDENCIES] npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+[INSTALL_DEPENDENCIES] npm warn deprecated glob@7.2.3: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+[INSTALL_DEPENDENCIES] added 777 packages, and audited 778 packages in 4s
+[INSTALL_DEPENDENCIES] 55 packages are looking for funding
+[INSTALL_DEPENDENCIES]   run `npm fund` for details
+[INSTALL_DEPENDENCIES] found 0 vulnerabilities
+The NODE_ENV environment variable is required but was not specified. Ensure the project is bundled with Expo CLI or NODE_ENV is set.
+Proceeding without mode-specific .env
+[READ_APP_CONFIG] Using app configuration:
+[READ_APP_CONFIG] {
+  "name": "translate",
+  "slug": "translate",
+  "version": "1.0.0",
+  "orientation": "portrait",
+  "icon": "./assets/icon.png",
+  "userInterfaceStyle": "light",
+  "newArchEnabled": true,
+  "splash": {
+    "image": "./assets/splash-icon.png",
+    "resizeMode": "contain",
+    "backgroundColor": "#ffffff"
+  },
+  "ios": {
+    "supportsTablet": true
+  },
+  "android": {
+    "adaptiveIcon": {
+      "foregroundImage": "./assets/adaptive-icon.png",
+      "backgroundColor": "#ffffff"
+    },
+    "edgeToEdgeEnabled": true,
+    "predictiveBackGestureEnabled": false,
+    "permissions": [
+      "android.permission.CAMERA",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+      "android.permission.MODIFY_AUDIO_SETTINGS"
+    ],
+    "package": "com.anonymous.translate"
+  },
+  "web": {
+    "favicon": "./assets/favicon.png"
+  },
+  "plugins": [
+    [
+      "expo-camera",
+      {
+        "cameraPermission": "실시간 자막 번역을 위해 카메라 접근 권한이 필요합니다."
+      }
+    ],
+    [
+      "expo-av",
+      {
+        "microphonePermission": "실시간 오디오 번역을 위해 마이크 접근 권한이 필요합니다."
+      }
+    ],
+    "react-native-frame-capture",
+    "rn-mlkit-ocr"
+  ],
+  "extra": {
+    "eas": {
+      "projectId": "876b1c1b-4d73-468b-a7a7-dfb1bfee6565"
+    }
+  },
+  "sdkVersion": "54.0.0",
+  "platforms": [
+    "ios",
+    "android",
+    "web"
+  ]
+}
+[RUN_EXPO_DOCTOR] Running "expo doctor"
+[RUN_EXPO_DOCTOR] Running 17 checks on your project...
+[RUN_EXPO_DOCTOR] 14/17 checks passed. 3 checks failed. Possible issues detected:
+[RUN_EXPO_DOCTOR] Use the --verbose flag to see more details about passed checks.
+[RUN_EXPO_DOCTOR] 
+[RUN_EXPO_DOCTOR] ✖ Check for common project setup issues
+[RUN_EXPO_DOCTOR] The .expo directory is not ignored by Git. It contains machine-specific device history and development server settings and should not be committed.
+[RUN_EXPO_DOCTOR] Advice:
+[RUN_EXPO_DOCTOR] Add ".expo/" to your .gitignore to avoid committing local Expo state.
+[RUN_EXPO_DOCTOR] 
+[RUN_EXPO_DOCTOR] ✖ Check that required peer dependencies are installed
+[RUN_EXPO_DOCTOR] Missing peer dependency: expo-font
+[RUN_EXPO_DOCTOR] Required by: @expo/vector-icons
+[RUN_EXPO_DOCTOR] Missing peer dependency: react-native-worklets
+[RUN_EXPO_DOCTOR] Required by: react-native-reanimated
+[RUN_EXPO_DOCTOR] Advice:
+[RUN_EXPO_DOCTOR] Install missing required peer dependencies with "npx expo install expo-font react-native-worklets"
+[RUN_EXPO_DOCTOR] Your app may crash outside of Expo Go without these dependencies. Native module peer dependencies must be installed directly.
+[RUN_EXPO_DOCTOR] 
+[RUN_EXPO_DOCTOR] ✖ Check that packages match versions required by installed Expo SDK
+[RUN_EXPO_DOCTOR] 
+[RUN_EXPO_DOCTOR] ⚠️ Minor version mismatches
+[RUN_EXPO_DOCTOR] package                         expected  found   
+[RUN_EXPO_DOCTOR] react-native-reanimated         ~4.1.1    4.2.2   
+[RUN_EXPO_DOCTOR] react-native-safe-area-context  ~5.6.0    5.7.0   
+[RUN_EXPO_DOCTOR] react-native-screens            ~4.16.0   4.24.0  
+[RUN_EXPO_DOCTOR] 
+[RUN_EXPO_DOCTOR] 
+[RUN_EXPO_DOCTOR] 
+[RUN_EXPO_DOCTOR] 3 packages out of date.
+[RUN_EXPO_DOCTOR] Advice:
+[RUN_EXPO_DOCTOR] Use 'npx expo install --check' to review and upgrade your dependencies.
+[RUN_EXPO_DOCTOR] To ignore specific packages, add them to "expo.install.exclude" in package.json. Learn more: https://expo.fyi/dependency-validation
+[RUN_EXPO_DOCTOR] 3 checks failed, indicating possible issues with the project.
+[RUN_EXPO_DOCTOR] Command "expo doctor" failed.
+Error: npx -y expo-doctor exited with non-zero code: 1
+    at ChildProcess.completionListener (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/spawn-async/build/spawnAsync.js:42:23)
+    at Object.onceWrapper (node:events:623:26)
+    at ChildProcess.emit (node:events:508:28)
+    at maybeClose (node:internal/child_process:1085:16)
+    at ChildProcess._handle.onexit (node:internal/child_process:304:5)
+    ...
+    at spawnAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/spawn-async/build/spawnAsync.js:7:23)
+    at spawn (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/turtle-spawn/dist/index.js:16:47)
+    at runExpoDoctor (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/common/setup.js:143:52)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async /Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/common/setup.js:122:17
+    at async BuildContext.runBuildPhase (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/context.js:123:28)
+    at async setupAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/common/setup.js:120:9)
+    at async buildAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/android.js:41:5)
+    at async runBuilderWithHooksAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/common.js:12:13)
+    at async Object.androidBuilder (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/android.js:28:16)
+[PREBUILD] The android project is malformed, project files will be cleared and reinitialized.
+[PREBUILD] - Clearing android
+[PREBUILD] ✔ Cleared android code
+[PREBUILD] - Creating native directory (./android)
+[PREBUILD] ✔ Created native directory
+[PREBUILD] - Updating package.json
+[PREBUILD] ✔ Updated package.json | no changes
+[PREBUILD] - Running prebuild
+[PREBUILD] » android: userInterfaceStyle: Install expo-system-ui in your project to enable this feature.
+[PREBUILD] - Running prebuild
+[PREBUILD] ✔ Finished prebuild
+[PREBUILD] Running "npm install" in /var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build directory
+[PREBUILD] up to date, audited 778 packages in 763ms
+[PREBUILD] 55 packages are looking for funding
+[PREBUILD]   run `npm fund` for details
+[PREBUILD] found 0 vulnerabilities
+[RESTORE_CACHE] Local builds do not support restoring cache
+[CALCULATE_EXPO_UPDATES_RUNTIME_VERSION] Resolved runtime version: null
+[PREPARE_CREDENTIALS] Writing secrets to the project's directory
+[PREPARE_CREDENTIALS] Injecting signing config into build.gradle
+[EAGER_BUNDLE] Starting Metro Bundler
+[EAGER_BUNDLE] Android Bundled 405ms index.ts (506 modules)
+[EAGER_BUNDLE] Writing bundle output to: /var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/6t12txqewr/index.js
+[EAGER_BUNDLE] Done writing bundle output
+[RUN_GRADLEW] Running 'gradlew :app:assembleRelease' in /var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/android
+[RUN_GRADLEW] Starting a Gradle Daemon (subsequent builds will be faster)
+[RUN_GRADLEW] > Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :gradle-plugin:settings-plugin:pluginDescriptors
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors
+[RUN_GRADLEW] > Task :gradle-plugin:settings-plugin:processResources
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources NO-SOURCE
+[RUN_GRADLEW] > Task :gradle-plugin:shared:processResources NO-SOURCE
+[RUN_GRADLEW] > Task :gradle-plugin:shared:compileKotlin
+[RUN_GRADLEW] > Task :gradle-plugin:shared:compileJava NO-SOURCE
+[RUN_GRADLEW] > Task :gradle-plugin:shared:classes UP-TO-DATE
+[RUN_GRADLEW] > Task :gradle-plugin:shared:jar
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava NO-SOURCE
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin-shared:classes UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin-shared:jar
+[RUN_GRADLEW] > Task :gradle-plugin:settings-plugin:compileKotlin
+[RUN_GRADLEW] > Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+[RUN_GRADLEW] > Task :gradle-plugin:settings-plugin:classes
+[RUN_GRADLEW] > Task :gradle-plugin:settings-plugin:jar
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava NO-SOURCE
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-settings-plugin:classes
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-settings-plugin:jar
+[RUN_GRADLEW] > Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-updates-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-module-gradle-plugin:pluginDescriptors
+[RUN_GRADLEW] > Task :expo-updates-gradle-plugin:pluginDescriptors
+[RUN_GRADLEW] > Task :expo-module-gradle-plugin:processResources
+[RUN_GRADLEW] > Task :expo-updates-gradle-plugin:processResources
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin:processResources
+[RUN_GRADLEW] > Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors
+[RUN_GRADLEW] > Task :gradle-plugin:react-native-gradle-plugin:processResources
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin:compileJava NO-SOURCE
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin:classes
+[RUN_GRADLEW] > Task :expo-gradle-plugin:expo-autolinking-plugin:jar
+[RUN_GRADLEW] > Task :gradle-plugin:react-native-gradle-plugin:compileKotlin
+[RUN_GRADLEW] > Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+[RUN_GRADLEW] > Task :gradle-plugin:react-native-gradle-plugin:classes
+[RUN_GRADLEW] > Task :gradle-plugin:react-native-gradle-plugin:jar
+[RUN_GRADLEW] > Task :expo-module-gradle-plugin:compileKotlin
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/expo-modules-core/expo-module-gradle-plugin/src/main/kotlin/expo/modules/plugin/android/AndroidLibraryExtension.kt:9:24 'var targetSdk: Int?' is deprecated. Will be removed from library DSL in v9.0. Use testOptions.targetSdk or/and lint.targetSdk instead.
+[RUN_GRADLEW] > Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+[RUN_GRADLEW] > Task :expo-module-gradle-plugin:classes
+[RUN_GRADLEW] > Task :expo-module-gradle-plugin:jar
+[RUN_GRADLEW] > Task :expo-updates-gradle-plugin:compileKotlin
+[RUN_GRADLEW] > Task :expo-updates-gradle-plugin:compileJava NO-SOURCE
+[RUN_GRADLEW] > Task :expo-updates-gradle-plugin:classes
+[RUN_GRADLEW] > Task :expo-updates-gradle-plugin:jar
+[RUN_GRADLEW] > Configure project :
+[RUN_GRADLEW] [32m[ExpoRootProject][0m Using the following versions:
+[RUN_GRADLEW]   - buildTools:  [32m36.0.0[0m
+[RUN_GRADLEW]   - minSdk:      [32m24[0m
+[RUN_GRADLEW]   - compileSdk:  [32m36[0m
+[RUN_GRADLEW]   - targetSdk:   [32m36[0m
+[RUN_GRADLEW]   - ndk:         [32m27.1.12297006[0m
+[RUN_GRADLEW]   - kotlin:      [32m2.1.20[0m
+[RUN_GRADLEW]   - ksp:         [32m2.1.20-2.0.1[0m
+[RUN_GRADLEW] > Configure project :app
+[RUN_GRADLEW] ℹ️  [33mApplying gradle plugin[0m '[32mexpo-updates-gradle-plugin[0m'
+[RUN_GRADLEW] > Configure project :expo
+[RUN_GRADLEW] Using expo modules
+[RUN_GRADLEW]   - [32mexpo-constants[0m (18.0.13)
+[RUN_GRADLEW]   - [32mexpo-eas-client[0m (1.0.8)
+[RUN_GRADLEW]   - [32mexpo-json-utils[0m (0.15.0)
+[RUN_GRADLEW]   - [32mexpo-manifests[0m (1.0.10)
+[RUN_GRADLEW]   - [32mexpo-modules-core[0m (3.0.29)
+[RUN_GRADLEW]   - [32mexpo-structured-headers[0m (5.0.0)
+[RUN_GRADLEW]   - [32mexpo-updates[0m (29.0.16)
+[RUN_GRADLEW]   - [32mexpo-updates-interface[0m (2.0.0)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-asset[0m (12.0.12)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-av[0m (16.0.8)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-camera[0m (17.0.10)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-file-system[0m (19.0.21)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-font[0m (14.0.11)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-haptics[0m (15.0.8)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-image-loader[0m (6.0.0)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-image-picker[0m (17.0.10)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-keep-awake[0m (15.0.8)
+[RUN_GRADLEW]   - [33m[📦][0m [32mexpo-speech[0m (14.0.8)
+[RUN_GRADLEW] Checking the license for package Android SDK Build-Tools 36 in /Users/hyunchan09/Library/Android/sdk/licenses
+[RUN_GRADLEW] License for package Android SDK Build-Tools 36 accepted.
+[RUN_GRADLEW] Preparing "Install Android SDK Build-Tools 36 v.36.0.0".
+[RUN_GRADLEW] "Install Android SDK Build-Tools 36 v.36.0.0" ready.
+[RUN_GRADLEW] Installing Android SDK Build-Tools 36 in /Users/hyunchan09/Library/Android/sdk/build-tools/36.0.0
+[RUN_GRADLEW] "Install Android SDK Build-Tools 36 v.36.0.0" complete.
+[RUN_GRADLEW] "Install Android SDK Build-Tools 36 v.36.0.0" finished.
+[RUN_GRADLEW] [=========                              ] 25%                                   [=========                              ] 25% Fetch remote repository...        [=======================================] 100% Fetch remote repository...
+[RUN_GRADLEW] > Task :expo-json-utils:preBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-modules-core:preBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-manifests:preBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-eas-client:preBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-updates:preBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-structured-headers:preBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-updates-interface:preBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :app:generateAutolinkingNewArchitectureFiles
+[RUN_GRADLEW] > Task :app:generateAutolinkingPackageList
+[RUN_GRADLEW] > Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+[RUN_GRADLEW] > Task :app:generateCodegenArtifactsFromSchema SKIPPED
+[RUN_GRADLEW] > Task :app:generateReactNativeEntryPoint
+[RUN_GRADLEW] > Task :react-native-worklets:assertMinimalReactNativeVersionTask
+[RUN_GRADLEW] > Task :react-native-worklets:assertNewArchitectureEnabledTask SKIPPED
+[RUN_GRADLEW] > Task :react-native-reanimated:assertMinimalReactNativeVersionTask
+[RUN_GRADLEW] > Task :react-native-reanimated:assertNewArchitectureEnabledTask SKIPPED
+[RUN_GRADLEW] > Task :expo-constants:createExpoConfig
+[RUN_GRADLEW] > Task :expo-constants:preBuild
+[RUN_GRADLEW] > Task :expo-constants:preReleaseBuild
+[RUN_GRADLEW] The NODE_ENV environment variable is required but was not specified. Ensure the project is bundled with Expo CLI or NODE_ENV is set. Using only .env.local and .env
+[RUN_GRADLEW] > Task :expo-constants:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo-constants:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-reanimated:assertWorkletsVersionTask
+[RUN_GRADLEW] > Task :expo-constants:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :expo-eas-client:preReleaseBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-eas-client:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo-eas-client:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :expo-eas-client:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :expo-json-utils:preReleaseBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-json-utils:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo-json-utils:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :expo-json-utils:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :expo-manifests:preReleaseBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-manifests:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo-manifests:mergeReleaseNativeLibs
+[RUN_GRADLEW] NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-safe-area-context:generateCodegenSchemaFromJavaScript
+[RUN_GRADLEW] > Task :expo-manifests:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :expo-modules-core:preReleaseBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :react-native-screens:generateCodegenSchemaFromJavaScript
+[RUN_GRADLEW] > Task :react-native-frame-capture:generateCodegenSchemaFromJavaScript
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:generateCodegenSchemaFromJavaScript
+[RUN_GRADLEW] > Task :react-native-worklets:generateCodegenSchemaFromJavaScript
+[RUN_GRADLEW] > Task :react-native-reanimated:generateCodegenSchemaFromJavaScript
+[RUN_GRADLEW] > Task :expo:generatePackagesList
+[RUN_GRADLEW] > Task :expo:preBuild
+[RUN_GRADLEW] > Task :expo:preReleaseBuild
+[RUN_GRADLEW] > Task :expo:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] No modules to process in combine-js-to-schema-cli. If this is unexpected, please check if you set up your NativeComponent correctly. See combine-js-to-schema.js for how codegen finds modules.
+[RUN_GRADLEW] > Task :expo:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :expo-structured-headers:preReleaseBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-structured-headers:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo-structured-headers:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :expo-structured-headers:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :expo-updates:preReleaseBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-updates:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo-updates:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :expo-updates:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :expo-updates-interface:preReleaseBuild UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-updates-interface:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo-updates-interface:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :expo-updates-interface:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :expo:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :expo:generateReleaseResValues
+[RUN_GRADLEW] > Task :expo:generateReleaseResources
+[RUN_GRADLEW] > Task :react-native-screens:generateCodegenArtifactsFromSchema
+[RUN_GRADLEW] > Task :react-native-screens:preBuild
+[RUN_GRADLEW] > Task :expo:packageReleaseResources
+[RUN_GRADLEW] > Task :react-native-screens:preReleaseBuild
+[RUN_GRADLEW] > Task :react-native-frame-capture:generateCodegenArtifactsFromSchema
+[RUN_GRADLEW] > Task :react-native-frame-capture:preBuild
+[RUN_GRADLEW] > Task :react-native-frame-capture:preReleaseBuild
+[RUN_GRADLEW] > Task :react-native-safe-area-context:generateCodegenArtifactsFromSchema
+[RUN_GRADLEW] > Task :react-native-frame-capture:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :react-native-safe-area-context:preBuild
+[RUN_GRADLEW] > Task :react-native-safe-area-context:preReleaseBuild
+[RUN_GRADLEW] > Task :react-native-frame-capture:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-frame-capture:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :react-native-frame-capture:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :react-native-safe-area-context:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :react-native-safe-area-context:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-frame-capture:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :react-native-frame-capture:generateReleaseResValues
+[RUN_GRADLEW] > Task :react-native-safe-area-context:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :react-native-safe-area-context:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :react-native-frame-capture:generateReleaseResources
+[RUN_GRADLEW] > Task :react-native-safe-area-context:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :react-native-safe-area-context:generateReleaseResValues
+[RUN_GRADLEW] > Task :react-native-frame-capture:packageReleaseResources
+[RUN_GRADLEW] > Task :react-native-safe-area-context:generateReleaseResources
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:generateCodegenArtifactsFromSchema
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:preBuild
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:preReleaseBuild
+[RUN_GRADLEW] > Task :react-native-safe-area-context:packageReleaseResources
+[RUN_GRADLEW] > Task :react-native-worklets:generateCodegenArtifactsFromSchema
+[RUN_GRADLEW] > Task :react-native-reanimated:generateCodegenArtifactsFromSchema
+[RUN_GRADLEW] > Task :react-native-worklets:prepareWorkletsHeadersForPrefabs
+[RUN_GRADLEW] > Task :react-native-worklets:preBuild
+[RUN_GRADLEW] > Task :react-native-worklets:preReleaseBuild
+[RUN_GRADLEW] > Task :react-native-reanimated:prepareReanimatedHeadersForPrefabs
+[RUN_GRADLEW] > Task :react-native-reanimated:preBuild
+[RUN_GRADLEW] > Task :app:preBuild
+[RUN_GRADLEW] > Task :app:preReleaseBuild
+[RUN_GRADLEW] > Task :react-native-reanimated:preReleaseBuild
+[RUN_GRADLEW] > Task :app:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :react-native-reanimated:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :expo-constants:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-constants:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :expo-constants:generateReleaseResValues
+[RUN_GRADLEW] > Task :expo-constants:generateReleaseResources
+[RUN_GRADLEW] > Task :expo-constants:packageReleaseResources
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:mergeReleaseJniLibFolders
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:mergeReleaseNativeLibs NO-SOURCE
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:copyReleaseJniLibsProjectOnly
+[RUN_GRADLEW] > Task :react-native-frame-capture:javaPreCompileRelease
+[RUN_GRADLEW] > Task :react-native-safe-area-context:javaPreCompileRelease
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:generateReleaseResValues
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:generateReleaseResources
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:packageReleaseResources
+[RUN_GRADLEW] > Task :react-native-safe-area-context:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :expo-constants:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :react-native-frame-capture:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :expo:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:javaPreCompileRelease
+[RUN_GRADLEW] > Task :expo:generateReleaseRFile
+[RUN_GRADLEW] > Task :react-native-frame-capture:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo-constants:generateReleaseRFile
+[RUN_GRADLEW] > Task :react-native-safe-area-context:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo-eas-client:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-constants:javaPreCompileRelease
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo-json-utils:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-eas-client:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :expo-eas-client:generateReleaseResValues
+[RUN_GRADLEW] > Task :expo-json-utils:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :expo-json-utils:generateReleaseResValues
+[RUN_GRADLEW] > Task :expo-eas-client:generateReleaseResources
+[RUN_GRADLEW] > Task :expo-json-utils:generateReleaseResources
+[RUN_GRADLEW] > Task :expo-eas-client:packageReleaseResources
+[RUN_GRADLEW] > Task :expo-json-utils:packageReleaseResources
+[RUN_GRADLEW] > Task :expo-eas-client:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :expo-modules-core:configureCMakeRelWithDebInfo[arm64-v8a]
+[RUN_GRADLEW] Checking the license for package CMake 3.22.1 in /Users/hyunchan09/Library/Android/sdk/licenses
+[RUN_GRADLEW] License for package CMake 3.22.1 accepted.
+[RUN_GRADLEW] Preparing "Install CMake 3.22.1 v.3.22.1".
+[RUN_GRADLEW] > Task :expo-eas-client:javaPreCompileRelease
+[RUN_GRADLEW] > Task :expo-eas-client:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo-json-utils:javaPreCompileRelease
+[RUN_GRADLEW] > Task :expo-manifests:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-manifests:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :expo-manifests:generateReleaseResValues
+[RUN_GRADLEW] > Task :expo-manifests:generateReleaseResources
+[RUN_GRADLEW] > Task :expo-manifests:packageReleaseResources
+[RUN_GRADLEW] > Task :expo-json-utils:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :expo-json-utils:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo-manifests:javaPreCompileRelease
+[RUN_GRADLEW] > Task :expo-structured-headers:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-structured-headers:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :expo-structured-headers:generateReleaseResValues
+[RUN_GRADLEW] > Task :expo-structured-headers:generateReleaseResources
+[RUN_GRADLEW] > Task :expo-structured-headers:packageReleaseResources
+[RUN_GRADLEW] > Task :expo-structured-headers:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :expo-manifests:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :expo-structured-headers:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo-manifests:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo-updates:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-updates:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :expo-updates:generateReleaseResValues
+[RUN_GRADLEW] > Task :expo-updates:generateReleaseResources
+[RUN_GRADLEW] > Task :expo-updates:packageReleaseResources
+[RUN_GRADLEW] > Task :expo-structured-headers:javaPreCompileRelease
+[RUN_GRADLEW] > Task :expo-updates-interface:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :expo-updates-interface:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :expo-updates-interface:generateReleaseResValues
+[RUN_GRADLEW] > Task :expo-updates-interface:generateReleaseResources
+[RUN_GRADLEW] > Task :expo-updates-interface:packageReleaseResources
+[RUN_GRADLEW] > Task :expo-updates:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :expo-updates:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo-updates-interface:javaPreCompileRelease
+[RUN_GRADLEW] > Task :expo-updates-interface:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :expo-updates-interface:generateReleaseRFile
+[RUN_GRADLEW] > Task :expo:javaPreCompileRelease
+[RUN_GRADLEW] > Task :react-native-reanimated:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :react-native-reanimated:generateReleaseResValues
+[RUN_GRADLEW] > Task :react-native-reanimated:generateReleaseResources
+[RUN_GRADLEW] > Task :react-native-reanimated:packageReleaseResources
+[RUN_GRADLEW] > Task :react-native-reanimated:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :react-native-reanimated:generateReleaseRFile
+[RUN_GRADLEW] > Task :react-native-reanimated:javaPreCompileRelease
+[RUN_GRADLEW] > Task :expo-updates:javaPreCompileRelease
+[RUN_GRADLEW] > Task :expo:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :expo-constants:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :expo-eas-client:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :expo-json-utils:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :expo-manifests:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :expo-structured-headers:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :expo-updates:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :expo-updates-interface:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :react-native-reanimated:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :expo:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :expo:processReleaseManifest
+[RUN_GRADLEW] > Task :expo-constants:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :expo-constants:processReleaseManifest
+[RUN_GRADLEW] > Task :expo-eas-client:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :expo-eas-client:processReleaseManifest
+[RUN_GRADLEW] > Task :expo-json-utils:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :expo-json-utils:processReleaseManifest
+[RUN_GRADLEW] > Task :expo-manifests:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :expo-manifests:processReleaseManifest
+[RUN_GRADLEW] > Task :expo-structured-headers:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :expo-structured-headers:processReleaseManifest
+[RUN_GRADLEW] > Task :expo-updates:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :expo-updates:processReleaseManifest
+[RUN_GRADLEW] > Task :expo-updates-interface:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :expo-updates-interface:processReleaseManifest
+[RUN_GRADLEW] > Task :react-native-reanimated:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :react-native-reanimated:processReleaseManifest
+[RUN_GRADLEW] > Task :react-native-screens:configureCMakeRelWithDebInfo[arm64-v8a]
+[RUN_GRADLEW] > Task :react-native-worklets:configureCMakeRelWithDebInfo[arm64-v8a]
+[RUN_GRADLEW] > Task :expo:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :expo-constants:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :expo-eas-client:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :expo-json-utils:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :expo-manifests:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :expo-structured-headers:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :expo-updates:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :expo-updates-interface:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :react-native-reanimated:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :expo:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :expo-constants:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :expo-eas-client:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :expo-json-utils:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :expo-manifests:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :expo-structured-headers:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :expo-updates:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :expo-updates-interface:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :react-native-reanimated:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :expo:mergeReleaseShaders
+[RUN_GRADLEW] > Task :expo:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :expo:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :expo:mergeReleaseAssets
+[RUN_GRADLEW] > Task :expo-constants:mergeReleaseShaders
+[RUN_GRADLEW] > Task :expo-constants:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :expo-constants:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-constants:mergeReleaseAssets
+[RUN_GRADLEW] > Task :expo-eas-client:mergeReleaseShaders
+[RUN_GRADLEW] > Task :expo-eas-client:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :expo-eas-client:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-eas-client:mergeReleaseAssets
+[RUN_GRADLEW] > Task :expo-json-utils:mergeReleaseShaders
+[RUN_GRADLEW] > Task :expo-json-utils:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :expo-json-utils:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-json-utils:mergeReleaseAssets
+[RUN_GRADLEW] > Task :expo-manifests:mergeReleaseShaders
+[RUN_GRADLEW] > Task :expo-manifests:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :expo-manifests:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-manifests:mergeReleaseAssets
+[RUN_GRADLEW] > Task :expo-structured-headers:mergeReleaseShaders
+[RUN_GRADLEW] > Task :expo-structured-headers:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :expo-structured-headers:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-structured-headers:mergeReleaseAssets
+[RUN_GRADLEW] > Task :expo-updates:mergeReleaseShaders
+[RUN_GRADLEW] > Task :expo-updates:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :expo-updates:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-updates:mergeReleaseAssets
+[RUN_GRADLEW] > Task :expo-updates-interface:mergeReleaseShaders
+[RUN_GRADLEW] > Task :expo-updates-interface:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :expo-updates-interface:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :expo-updates-interface:mergeReleaseAssets
+[RUN_GRADLEW] > Task :react-native-reanimated:mergeReleaseShaders
+[RUN_GRADLEW] > Task :react-native-reanimated:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-reanimated:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :react-native-reanimated:mergeReleaseAssets
+[RUN_GRADLEW] > Task :expo:extractProguardFiles
+[RUN_GRADLEW] > Task :expo-constants:extractProguardFiles
+[RUN_GRADLEW] > Task :expo-constants:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :expo-eas-client:extractProguardFiles
+[RUN_GRADLEW] > Task :expo-eas-client:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :expo-json-utils:extractProguardFiles
+[RUN_GRADLEW] > Task :expo-json-utils:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :expo-manifests:extractProguardFiles
+[RUN_GRADLEW] > Task :expo-manifests:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :expo-structured-headers:extractProguardFiles
+[RUN_GRADLEW] > Task :expo-structured-headers:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :expo-updates:extractProguardFiles
+[RUN_GRADLEW] > Task :expo-updates-interface:extractProguardFiles
+[RUN_GRADLEW] > Task :expo-updates-interface:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :expo-updates:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :expo:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :react-native-reanimated:processReleaseJavaRes NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-reanimated:extractProguardFiles
+[RUN_GRADLEW] > Task :react-native-reanimated:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :expo:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :expo:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :expo:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :react-native-reanimated:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :react-native-reanimated:mergeReleaseJavaResource
+[RUN_GRADLEW] > Task :expo-updates:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :expo-updates:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :expo-updates:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :expo-constants:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :expo-constants:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :expo-constants:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :expo-eas-client:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :expo-eas-client:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :expo-eas-client:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :expo-manifests:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :expo-manifests:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :expo-manifests:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :expo-json-utils:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :expo-json-utils:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :expo-json-utils:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :expo-structured-headers:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :expo-structured-headers:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :expo-structured-headers:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :expo-updates-interface:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :expo-updates-interface:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :expo-updates-interface:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :expo-constants:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :expo-eas-client:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :expo-json-utils:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :expo-manifests:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :expo-structured-headers:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :expo-updates:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :expo-updates-interface:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :expo:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :react-native-reanimated:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :react-native-frame-capture:compileReleaseKotlin
+[RUN_GRADLEW] > Task :react-native-safe-area-context:compileReleaseKotlin
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:compileReleaseKotlin
+[RUN_GRADLEW] > Task :expo-modules-core:configureCMakeRelWithDebInfo[arm64-v8a]
+[RUN_GRADLEW] "Install CMake 3.22.1 v.3.22.1" ready.
+[RUN_GRADLEW] Installing CMake 3.22.1 in /Users/hyunchan09/Library/Android/sdk/cmake/3.22.1
+[RUN_GRADLEW] "Install CMake 3.22.1 v.3.22.1" complete.
+[RUN_GRADLEW] "Install CMake 3.22.1 v.3.22.1" finished.
+[RUN_GRADLEW] > Task :app:buildKotlinToolingMetadata
+[RUN_GRADLEW] > Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[RUN_GRADLEW] > Task :app:checkReleaseDuplicateClasses
+[RUN_GRADLEW] > Task :app:generateReleaseBuildConfig
+[RUN_GRADLEW] > Task :react-native-frame-capture:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :react-native-safe-area-context:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:writeReleaseAarMetadata
+[RUN_GRADLEW] > Task :react-native-frame-capture:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :react-native-frame-capture:processReleaseManifest
+[RUN_GRADLEW] > Task :react-native-safe-area-context:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :react-native-safe-area-context:processReleaseManifest
+[RUN_GRADLEW] package="com.th3rdwave.safeareacontext" found in source AndroidManifest.xml: /private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-safe-area-context/android/src/main/AndroidManifest.xml.
+[RUN_GRADLEW] Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+[RUN_GRADLEW] Recommendation: remove package="com.th3rdwave.safeareacontext" from the source AndroidManifest.xml: /private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-safe-area-context/android/src/main/AndroidManifest.xml.
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:processReleaseManifest
+[RUN_GRADLEW] > Task :react-native-frame-capture:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :react-native-safe-area-context:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:compileReleaseLibraryResources
+[RUN_GRADLEW] > Task :react-native-frame-capture:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :react-native-safe-area-context:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:prepareReleaseArtProfile
+[RUN_GRADLEW] > Task :react-native-frame-capture:mergeReleaseShaders
+[RUN_GRADLEW] > Task :react-native-frame-capture:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-frame-capture:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :react-native-frame-capture:mergeReleaseAssets
+[RUN_GRADLEW] > Task :react-native-safe-area-context:mergeReleaseShaders
+[RUN_GRADLEW] > Task :react-native-safe-area-context:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-safe-area-context:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :react-native-safe-area-context:mergeReleaseAssets
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:mergeReleaseShaders
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:compileReleaseShaders NO-SOURCE
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:generateReleaseAssets UP-TO-DATE
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:mergeReleaseAssets
+[RUN_GRADLEW] > Task :react-native-frame-capture:extractProguardFiles
+[RUN_GRADLEW] > Task :react-native-frame-capture:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :react-native-safe-area-context:extractProguardFiles
+[RUN_GRADLEW] > Task :react-native-safe-area-context:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:extractProguardFiles
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:prepareLintJarForPublish
+[RUN_GRADLEW] > Task :react-native-frame-capture:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-frame-capture:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :react-native-frame-capture:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :react-native-safe-area-context:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :react-native-safe-area-context:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :react-native-safe-area-context:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:stripReleaseDebugSymbols NO-SOURCE
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:copyReleaseJniLibsProjectAndLocalJars
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:extractDeepLinksForAarRelease
+[RUN_GRADLEW] > Task :react-native-frame-capture:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :react-native-safe-area-context:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:writeReleaseLintModelMetadata
+[RUN_GRADLEW] > Task :app:createBundleReleaseJsAndAssets
+[RUN_GRADLEW] Starting Metro Bundler
+[RUN_GRADLEW] warning: Bundler cache is empty, rebuilding (this may take a minute)
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:compileReleaseKotlin
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/rn-mlkit-ocr/android/src/main/java/com/rnmlkitocr/RnMlkitOcrPackage.kt:10:16 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+[RUN_GRADLEW] > Task :app:createBundleReleaseJsAndAssets
+[RUN_GRADLEW] Android ./index.ts ▓▓░░░░░░░░░░░░░░ 16.0% (4/9)
+[RUN_GRADLEW] > Task :react-native-safe-area-context:compileReleaseKotlin
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-safe-area-context/android/src/main/java/com/th3rdwave/safeareacontext/SafeAreaView.kt:59:23 'val uiImplementation: UIImplementation!' is deprecated. Deprecated in Java.
+[RUN_GRADLEW] > Task :app:createBundleReleaseJsAndAssets
+[RUN_GRADLEW] Android ./index.ts ▓▓▓▓▓▓▓▓▓▓░░░░░░ 62.9% (353/445)
+[RUN_GRADLEW] Android ./index.ts ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (606/606)
+[RUN_GRADLEW] Android Bundled 9175ms index.ts (606 modules)
+[RUN_GRADLEW] Writing bundle output to: /private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/android/app/build/generated/assets/createBundleReleaseJsAndAssets/index.android.bundle
+[RUN_GRADLEW] Writing sourcemap output to: /private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/android/app/build/intermediates/sourcemaps/react/release/index.android.bundle.packager.map
+[RUN_GRADLEW] > Task :react-native-frame-capture:compileReleaseKotlin
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-frame-capture/android/src/main/java/com/framecapture/CaptureManager.kt:235:23 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-frame-capture/android/src/main/java/com/framecapture/CaptureManager.kt:235:38 'fun getRealMetrics(p0: DisplayMetrics!): Unit' is deprecated. Deprecated in Java.
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-frame-capture/android/src/main/java/com/framecapture/FrameCaptureModule.kt:63:49 'val currentActivity: Activity?' is deprecated. Deprecated in 0.80.0. Use getReactApplicationContext.getCurrentActivity() instead.
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-frame-capture/android/src/main/java/com/framecapture/FrameCaptureModule.kt:63:49 This synthetic property is based on the getter function 'fun getCurrentActivity(): Activity?' from Kotlin. In the future, synthetic properties will be available only if the base getter function came from Java. Consider replacing this property access with a 'getCurrentActivity()' function call.
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-frame-capture/android/src/main/java/com/framecapture/FrameCapturePackage.kt:3:8 'class TurboReactPackage : BaseReactPackage' is deprecated. Use BaseReactPackage instead.
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-frame-capture/android/src/main/java/com/framecapture/FrameCapturePackage.kt:9:29 'class TurboReactPackage : BaseReactPackage' is deprecated. Use BaseReactPackage instead.
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-frame-capture/android/src/main/java/com/framecapture/ScreenCaptureService.kt:106:38 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
+[RUN_GRADLEW] w: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/node_modules/react-native-frame-capture/android/src/main/java/com/framecapture/ScreenCaptureService.kt:107:45 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
+[RUN_GRADLEW] > Task :app:createBundleReleaseJsAndAssets
+[RUN_GRADLEW] Done writing bundle output
+[RUN_GRADLEW] Done writing sourcemap output
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:compileReleaseJavaWithJavac
+[RUN_GRADLEW] > Task :react-native-frame-capture:compileReleaseJavaWithJavac
+[RUN_GRADLEW] > Task :react-native-safe-area-context:compileReleaseJavaWithJavac
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:bundleLibRuntimeToDirRelease
+[RUN_GRADLEW] > Task :react-native-frame-capture:bundleLibCompileToJarRelease
+[RUN_GRADLEW] > Task :react-native-safe-area-context:bundleLibRuntimeToDirRelease
+[RUN_GRADLEW] > Task :react-native-safe-area-context:bundleLibCompileToJarRelease
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:bundleLibCompileToJarRelease
+[RUN_GRADLEW] > Task :react-native-frame-capture:bundleLibRuntimeToJarRelease
+[RUN_GRADLEW] > Task :react-native-frame-capture:bundleLibRuntimeToDirRelease
+[RUN_GRADLEW] > Task :react-native-safe-area-context:bundleLibRuntimeToJarRelease
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:bundleLibRuntimeToJarRelease
+[RUN_GRADLEW] > Task :react-native-frame-capture:processReleaseJavaRes
+[RUN_GRADLEW] > Task :react-native-frame-capture:createFullJarRelease
+[RUN_GRADLEW] > Task :react-native-safe-area-context:processReleaseJavaRes
+[RUN_GRADLEW] > Task :react-native-safe-area-context:createFullJarRelease
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:processReleaseJavaRes
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:createFullJarRelease
+[RUN_GRADLEW] > Task :app:generateReleaseResValues
+[RUN_GRADLEW] > Task :app:generateReleaseResources
+[RUN_GRADLEW] > Task :app:packageReleaseResources
+[RUN_GRADLEW] > Task :app:createReleaseCompatibleScreenManifests
+[RUN_GRADLEW] > Task :app:extractDeepLinksRelease
+[RUN_GRADLEW] > Task :app:parseReleaseLocalResources
+[RUN_GRADLEW] > Task :app:javaPreCompileRelease
+[RUN_GRADLEW] > Task :app:desugarReleaseFileDependencies
+[RUN_GRADLEW] > Task :app:mergeReleaseStartupProfile
+[RUN_GRADLEW] > Task :react-native-worklets:configureCMakeRelWithDebInfo[arm64-v8a] FAILED
+[RUN_GRADLEW] > Task :react-native-screens:configureCMakeRelWithDebInfo[arm64-v8a] FAILED
+[RUN_GRADLEW] > Task :expo-modules-core:configureCMakeRelWithDebInfo[arm64-v8a] FAILED
+[RUN_GRADLEW] > Task :react-native-safe-area-context:generateReleaseLintModel
+[RUN_GRADLEW] > Task :react-native-frame-capture:generateReleaseLintModel
+[RUN_GRADLEW] > Task :rn-mlkit-ocr:generateReleaseLintModel
+[RUN_GRADLEW] > Task :app:mergeExtDexRelease
+[RUN_GRADLEW] [Incubating] Problems report is available at: file:///private/var/folders/mt/j07fcysx2k75rbndpv98b00m0000gn/T/eas-build-local-nodejs/1bf0fe80-3467-4860-b3d2-841180fab2fa/build/android/build/reports/problems/problems-report.html
+[RUN_GRADLEW] Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[RUN_GRADLEW] You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[RUN_GRADLEW] For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+[RUN_GRADLEW] 343 actionable tasks: 343 executed
+[RUN_GRADLEW] FAILURE: Build completed with 3 failures.
+[RUN_GRADLEW] 1: Task failed with an exception.
+[RUN_GRADLEW] -----------
+[RUN_GRADLEW] * What went wrong:
+[RUN_GRADLEW] Execution failed for task ':react-native-worklets:configureCMakeRelWithDebInfo[arm64-v8a]'.
+[RUN_GRADLEW] > WARNING: A restricted method in java.lang.System has been called
+[RUN_GRADLEW] * Try:
+[RUN_GRADLEW] > Run with --stacktrace option to get the stack trace.
+[RUN_GRADLEW] > Run with --info or --debug option to get more log output.
+[RUN_GRADLEW] > Run with --scan to get full insights.
+[RUN_GRADLEW] > Get more help at https://help.gradle.org.
+[RUN_GRADLEW] ==============================================================================
+[RUN_GRADLEW] 2: Task failed with an exception.
+[RUN_GRADLEW] -----------
+[RUN_GRADLEW] * What went wrong:
+[RUN_GRADLEW] Execution failed for task ':react-native-screens:configureCMakeRelWithDebInfo[arm64-v8a]'.
+[RUN_GRADLEW] > WARNING: A restricted method in java.lang.System has been called
+[RUN_GRADLEW] * Try:
+[RUN_GRADLEW] > Run with --stacktrace option to get the stack trace.
+[RUN_GRADLEW] > Run with --info or --debug option to get more log output.
+[RUN_GRADLEW] > Run with --scan to get full insights.
+[RUN_GRADLEW] > Get more help at https://help.gradle.org.
+[RUN_GRADLEW] ==============================================================================
+[RUN_GRADLEW] 3: Task failed with an exception.
+[RUN_GRADLEW] -----------
+[RUN_GRADLEW] * What went wrong:
+[RUN_GRADLEW] Execution failed for task ':expo-modules-core:configureCMakeRelWithDebInfo[arm64-v8a]'.
+[RUN_GRADLEW] > WARNING: A restricted method in java.lang.System has been called
+[RUN_GRADLEW] * Try:
+[RUN_GRADLEW] > Run with --stacktrace option to get the stack trace.
+[RUN_GRADLEW] > Run with --info or --debug option to get more log output.
+[RUN_GRADLEW] > Run with --scan to get full insights.
+[RUN_GRADLEW] > Get more help at https://help.gradle.org.
+[RUN_GRADLEW] ==============================================================================
+[RUN_GRADLEW] BUILD FAILED in 2m 25s
+[RUN_GRADLEW] Error: Gradle build failed with unknown error. See logs for the "Run gradlew" phase for more information.
+
+Build failed
+Gradle build failed with unknown error. See logs for the "Run gradlew" phase for more information.
+Error: Gradle build failed with unknown error. See logs for the "Run gradlew" phase for more information.
+    at resolveBuildPhaseErrorAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/buildErrors/detectError.js:70:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async BuildContext.handleBuildPhaseErrorAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/context.js:190:28)
+    at async BuildContext.runBuildPhase (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/context.js:135:35)
+    at async buildAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/android.js:122:5)
+    at async runBuilderWithHooksAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/common.js:12:13)
+    at async Object.androidBuilder (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/@expo/build-tools/dist/builders/android.js:28:16)
+    at async buildAndroidAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/eas-cli-local-build-plugin/dist/android.js:43:12)
+    at async buildAsync (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/eas-cli-local-build-plugin/dist/build.js:54:29)
+    at async main (/Users/hyunchan09/.npm/_npx/9dcdd6ab8c3634c3/node_modules/eas-cli-local-build-plugin/dist/main.js:16:9)
+npx -y eas-cli-local-build-plugin@18.0.2 eyJqb2IiOnsidHlwZSI6Im1hbmFnZWQiLCJwbGF0Zm9ybSI6ImFuZHJvaWQiLCJwcm9qZWN0Um9vdERpcmVjdG9yeSI6Ii4iLCJwcm9qZWN0QXJjaGl2ZSI6eyJ0eXBlIjoiUEFUSCIsInBhdGgiOiIvdmFyL2ZvbGRlcnMvbXQvajA3ZmN5c3gyazc1cmJuZHB2OThiMDBtMDAwMGduL1QvZWFzLWNsaS1ub2RlanMvNzI4ZjBlMDYtYThhMy00YTU5LWEwNzktNTgwNGU1M2IxMGY0LnRhci5neiJ9LCJidWlsZGVyRW52aXJvbm1lbnQiOnsiZW52Ijp7fX0sImNhY2hlIjp7ImRpc2FibGVkIjpmYWxzZSwicGF0aHMiOltdLCJjbGVhciI6ZmFsc2V9LCJzZWNyZXRzIjp7ImJ1aWxkQ3JlZGVudGlhbHMiOnsia2V5c3RvcmUiOnsiZGF0YUJhc2U2NCI6Ii91Mys3UUFBQUFJQUFBQUJBQUFBQVFBZ01USmhOREJpWXpkaU16azNPRFJqWkdNMk9EVmtNR1JrWVdOaFkySmhZbVlBQUFHY2s1MjI1QUFBQlA4d2dnVDdNQXdHQ2lzR0FRUUJLZ0lSQVFFRWdnVHBVZlZaNlduWUE3SThMcHRwZ3A2MzhTcXc2aEdNVDYxamhuWW5pNG55dGZwdkpOYTBvZnh5V3ozK0trWXBHZ1kyV0xhb1BFeGJrczVqb0xIdDlYWFIwZkg3c3FLdnA5QW5pK25Xai9qTzZFeDFiSkwrLzJmTDE3OTRNM1BzeDJaamR3TGRsY1JhV2ROTGtZMXRMSDdVTlFFdEdvMzJubGkvc1l2YzZKdFFaZnJyQzFLVEczbytMSWhUUnVxUGg2dXlPU09FVkYvZ1kzajAzemRFZTVPMlhxR0owamhIcG5MU3dNN1c4MnBjRmhpQzlTVGJ6dW8rdG1Qd2hEY25IbDNNTGNUZlhaRForb0JoeC9ON2NXeWZxelgveGFEZlhmVm5CVGN1K0JJZ1FKRktMSXBzTFdEU29FeVR5UEtzWWpINVMzTmlrbWlsbHlpdkpBQjhFb0ZZK1M4SFpNNDg2VzhEOWVvS1RveUNaaDVIN2Z5VWFkQms3SGs5WjFyQjRHUVFvZ3FIclhGeUVvMmI3ek9CNWdkUndvQ29PUWxERGlkNDU5UHJQOVAvYzBUbjVvNGVTeERFNDgwRmJsSmVqSm80OEM1QjJLaFpwNjVsc1NMcG5UU3Z6dkdjdG9MS1R6SHZyMTYwVkROdGJ0UzY3MjRHVDR5L2ZvT3ZUNjAvOTArZlhwREpyenl3c0hyeWdnVk00YVBJazJRU3BmcVYrUTFnZE55ZThXaWdQZERrTUZ5SnM0bjMyQ1dIZm45dnNtL0NDQWgzd1UvOHVBTnVoT0lVNWxEZlRmNFNIYzJVbTRITnk4bWVDalU4dC9NRU90QVVIa0Y2MjRPTnZWbXBzdDNKa1VYb3M2UUo4QkJuVnZSMVd0QlVpbmJnRHc2MW8zZUdyN21oa2hqM3NCTzlTU3gyMkM4ckFUWXBKM1FzVGVNMnQrS21DZk4yQURPRnRrNFJaRTVrbUF6UHZ2UUJDMUs0d3BtTkg1UTc5SkhCcEl0bktIanYxMjJzY2tBVGxRZXhNZDY1bHVKVU9LVmVIZC9HNlMwbGpYckNyalZ2UnVHTkJieUhtNGRIM1FETzQrSnhKVGNWK3ZNdHNzZ3YxdXVCYm1xSVhURS9lSDI5Z0V5U3pocFpFdG9KWDhrWTlXVXR2YUdxZVNRbUdOSlBZeVltUEdpMzIxcEE0dVVrTjhXVUtldm1PU1pVWDd2SXpxV3pNc0F0VjhOZ0NLMkdEUTM4OUlyWEo5em9PaXl6NXBCSTZ0dGxHWUlISmV1QWxJTmhQaFh4OEQzcnozdVpPTmpiTVREbVRhWmloZk5KUEVoQ1RPMWVxS29ZUVRWUFFnT1Q0c0Z5ZG1HVlhFOGpCdzRDSlhqV29LYmlNR1A2REIxb2R1ZTZuWVRhWnA5SE5uckx0b0plTDg5eHRwRWx0bjdHd3owRUpSTnp5QjVIV01WWWpkbUFGTVN6cENQbTFkQkhJTjRVaVVsQlZIRHdYVzdoLzZrcmN1Q1JzWTBTUWZRZXdoTTZ0NzF0cFIxNVE3Y2w3R1hyME15K3pub2IyRXBHVWpWa2lQUksyQ1ZCSFdPZWNRSXFtUTQyODFyQTZCcnM1dFNZQ05Ncm5FSGh0UCs1eFdrTWJ0ZXZVTGtDQW9lNktnN01QV3JVbHF6TkJZRWdNRm5RUThLd2ZKNEVzMzBYTU40ZVBPK0lQb3dCWVZ3YVVTbWxKZjB0aHVoVEs2S2FxSWdDM1Y2VjVySFl3cHhaY3lhRXp5VU1zemdaSy9Vb2k5MUFVT1ExR0F6Vi9UaVdYZlh4QmpNSlAzc0R2cU1OWlovTXRkbkZuSzY4V0hnVFppQlJoaTZFc25TZlNDa1Jpbi9ubTZpejNVb2dNUE5UbllDQ3dVQ0hYcTNTZk9pOEFWNyswRHg3U1A0VzFzd2xUbmpWQ1orSTNxWHVMZXYwY1JVZjdaQlZsSGZIdllpdGk1NjlUOGxmVGNDNlZuMndrZWtLWGpETjJTekk4eUhmS25hZjZCR0VtUkZtRWI4OVUvZ2xXTURzZW1oMXVUK1I5TGhzMGRYRytTNHZrMlFUOXQwcVNEaGhmclVrSzd2Yk1BS2tuMXB3UHR3eG9LZGduclFWUVpqZHlMbytUUVVYZmJYVHJLSVY1ci9BS0FoMTBQUStvejVGblhVRXhzaHozU0tHMW9DM25Mb2F1dUV5c0R1WEMzVXJOMUxlT0ZKMmhlMXNwOFE0bGdhRUFBQUFBUUFGV0M0MU1Ea0FBQU14TUlJRExUQ0NBaFdnQXdJQkFnSUlWWkY5K2FvZzVnWXdEUVlKS29aSWh2Y05BUUVNQlFBd1JERUxNQWtHQTFVRUJoTUNWVk14Q1RBSEJnTlZCQWdUQURFSk1BY0dBMVVFQnhNQU1Ra3dCd1lEVlFRS0V3QXhDVEFIQmdOVkJBc1RBREVKTUFjR0ExVUVBeE1BTUNBWERUSTJNREl5TlRBM01EVXhNbG9ZRHpJd05UTXdOekV6TURjd05URXlXakJFTVFzd0NRWURWUVFHRXdKVlV6RUpNQWNHQTFVRUNCTUFNUWt3QndZRFZRUUhFd0F4Q1RBSEJnTlZCQW9UQURFSk1BY0dBMVVFQ3hNQU1Ra3dCd1lEVlFRREV3QXdnZ0VpTUEwR0NTcUdTSWIzRFFFQkFRVUFBNElCRHdBd2dnRUtBb0lCQVFDdEprb2YxUC82eXdsYUxyeTNDazJDbS92U003aXgxWDNpZVNFVGFrSGtXamF2dkl0Z0UxcTIzSjY4dUdDMEh6VHNWQ3ZuN0dQRjJmalQ2THN1OEs5bGlUSDh6SFJpRC92VWhPSEw0TmZPM3BocTFmeUFNMkZrU0FSMVQ0NnhOanphRHZuK0VMSnphUjVwekxaZkxCdXBSckxmaGFLdGVoaGp1dXNtNERCK3h2MWNtdE9wZTVwVmx4OVFjRFFwdFoxUzJlRGxUcHZPRlFaU3o0TG9XMHhCZVk1c0FaN3psZ0g3Q1BNVkJxT1ZKNGx5MGVDSmowV0x6eVdFN2YzZ0RuT3Mvcm1pQnZTV2xEcU1BUGJuODJ0WHJvTWlUSVRNaCtyTENuVTZFWjRnUDkvUUphQVhja0sxMnRBOU1Ca3B5ZTg5bUZONWRGTm84dU5YdVFtWjBBbU5BZ01CQUFHaklUQWZNQjBHQTFVZERnUVdCQlNKZ2lhcHVWWVA0VjRMd1ZPL01tc25WMkZQcHpBTkJna3Foa2lHOXcwQkFRd0ZBQU9DQVFFQVNFVnk5TkY1TTJWaXVjaDlnbnBTajMyVHA0Vk91ZHlKMENMZm00cmlRalhxVWlMbTZlR1dBd1pXZUtjSWRjeXV1UFBCUExnMjZ4V2NCc3hRWFIwVDRmR2l0NEtCWFo4OHpLVzR4L0dHa01pYm5kb01QMjdnL0svWG9FNGVoNHV5YmNqajZPc3NnZjFQOHNXK1ppZ0hkbVMxdVVFUnZIOGNUclFlRlR5Nlg1MCtFWXJBeWZVdUU5SXZ2ak5WMlRQWVJCTkM3NTArQTVod1VYUmNXYkJIZUNkdmNQbmt5bUNqcHZvR3dzNDlzWWMwZHBCV3BoOWMrTDhiL3hpWjByNVF0Q1RnYWpkcFlJTUtJMUJYZUxFRmdjNFUweXpNMGdNRHNGN2VFWFVGTERYWHZNc1FCU2hJdEJ4Y0JSZ00wTFhsaEZBdFJRUjJsT3hiL245UmpXYW10YW1mUHJrL1h1UGpHbFZaQVF2QU5Kc1QzamEvIiwia2V5c3RvcmVQYXNzd29yZCI6IjU2MmI5MGQ2M2FhZWNiMjVjMzE5ZjgzNGFmMzY4MmY0Iiwia2V5QWxpYXMiOiIxMmE0MGJjN2IzOTc4NGNkYzY4NWQwZGRhY2FjYmFiZiIsImtleVBhc3N3b3JkIjoiODljZDVlOTI2OTgxMmEwMTQ2Y2MwNDVjOTQ1NzVhOWUifX19LCJ1cGRhdGVzIjp7fSwiYnVpbGRUeXBlIjoiYXBrIiwidXNlcm5hbWUiOiJoeXVuY2hhbjA5IiwidmVyc2lvbiI6eyJ2ZXJzaW9uQ29kZSI6IjEifSwiZXhwZXJpbWVudGFsIjp7fSwibW9kZSI6ImJ1aWxkIiwidHJpZ2dlcmVkQnkiOiJFQVNfQ0xJIiwiYXBwSWQiOiI4NzZiMWMxYi00ZDczLTQ2OGItYTdhNy1kZmIxYmZlZTY1NjUiLCJpbml0aWF0aW5nVXNlcklkIjoiZDIxMjhiN2MtZTU4NC00ZTg2LTkzNWMtMGEwYTkyOTAxOTkzIn0sIm1ldGFkYXRhIjp7InRyYWNraW5nQ29udGV4dCI6eyJ0cmFja2luZ19pZCI6IjM0NjQ3MWJjLWE2NWItNDljZC1hM2U2LTRjZTNhN2Q0MjdkNyIsInBsYXRmb3JtIjoiYW5kcm9pZCIsInNka192ZXJzaW9uIjoiNTQuMC4wIiwiYWNjb3VudF9pZCI6IjY3NDRkYzE2LTgyZTItNDgzNy04MzFkLTc5ZTJhMWZjZWY2ZiIsInByb2plY3RfaWQiOiI4NzZiMWMxYi00ZDczLTQ2OGItYTdhNy1kZmIxYmZlZTY1NjUiLCJwcm9qZWN0X3R5cGUiOiJtYW5hZ2VkIiwiZGV2X2NsaWVudCI6ZmFsc2UsIm5vX3dhaXQiOmZhbHNlLCJydW5fZnJvbV9jaSI6ZmFsc2UsImxvY2FsIjp0cnVlfSwiYXBwQnVpbGRWZXJzaW9uIjoiMSIsImFwcFZlcnNpb24iOiIxLjAuMCIsImNsaVZlcnNpb24iOiIxOC4wLjUiLCJ3b3JrZmxvdyI6Im1hbmFnZWQiLCJjcmVkZW50aWFsc1NvdXJjZSI6InJlbW90ZSIsInNka1ZlcnNpb24iOiI1NC4wLjAiLCJmaW5nZXJwcmludEhhc2giOiJjZjRiNjhmNGY4ODJiM2UxZTYyMGRkOGM0YzI0OThiMDU3OThmODIwIiwicmVhY3ROYXRpdmVWZXJzaW9uIjoiMC44MS41IiwiZGlzdHJpYnV0aW9uIjoiaW50ZXJuYWwiLCJhcHBOYW1lIjoidHJhbnNsYXRlIiwiYXBwSWRlbnRpZmllciI6ImNvbS5hbm9ueW1vdXMudHJhbnNsYXRlIiwiYnVpbGRQcm9maWxlIjoicHJldmlldyIsInVzZXJuYW1lIjoiaHl1bmNoYW4wOSIsInJ1bldpdGhOb1dhaXRGbGFnIjpmYWxzZSwicnVuRnJvbUNJIjpmYWxzZSwiZGV2ZWxvcG1lbnRDbGllbnQiOmZhbHNlLCJyZXF1aXJlZFBhY2thZ2VNYW5hZ2VyIjoibnBtIiwic2ltdWxhdG9yIjpmYWxzZX19 exited with non-zero code: 1
+    Error: build command failed.

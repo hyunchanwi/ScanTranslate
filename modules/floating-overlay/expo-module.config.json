@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["FloatingOverlayModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.floatingoverlay.FloatingOverlayModule"]
+  }
+}
